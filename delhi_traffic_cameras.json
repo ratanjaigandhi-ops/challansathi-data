@@ -1,0 +1,56 @@
+
+{
+  "last_updated": "2026-01-02",
+  "source": "Delhi Traffic Police (RLVD & OSVD)",
+  "disclaimer": "Camera locations are indicative and provided for public awareness and road safety purposes.",
+  "cameras": [
+    {
+      "camera_id": "RLVD_001",
+      "camera_type": "RLVD",
+      "name": "Kingsway Camp Red Light",
+      "latitude": 28.6679,
+      "longitude": 77.2197,
+      "confidence": "approximate"
+    },
+    {
+      "camera_id": "RLVD_002",
+      "camera_type": "RLVD",
+      "name": "Chirag Delhi Flyover Crossing",
+      "latitude": 28.5414,
+      "longitude": 77.2317,
+      "confidence": "approximate"
+    },
+    {
+      "camera_id": "RLVD_003",
+      "camera_type": "RLVD",
+      "name": "Punjabi Bagh – Moti Nagar Ring Road",
+      "latitude": 28.6693,
+      "longitude": 77.1284,
+      "confidence": "approximate"
+    },
+    {
+      "camera_id": "RLVD_004",
+      "camera_type": "RLVD",
+      "name": "IIT Gate Crossing",
+      "latitude": 28.5472,
+      "longitude": 77.1938,
+      "confidence": "approximate"
+    },
+    {
+      "camera_id": "OSVD_001",
+      "camera_type": "OSVD",
+      "name": "NH-24 near Yamuna Bridge",
+      "latitude": 28.6159,
+      "longitude": 77.2530,
+      "confidence": "approximate"
+    },
+    {
+      "camera_id": "OSVD_002",
+      "camera_type": "OSVD",
+      "name": "Signature Bridge",
+      "latitude": 28.7067,
+      "longitude": 77.2475,
+      "confidence": "approximate"
+    }
+  ]
+}
